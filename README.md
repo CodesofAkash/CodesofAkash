@@ -31,13 +31,13 @@ More, including my developer tools and earlier projects: [codesofakash.in/projec
 
 ## Tech Stack
 
-**Frontend** Next.js, React, TypeScript, Tailwind CSS, Zustand, TanStack Query
-**Animation & 3D** GSAP, Motion, Three.js, React Three Fiber
-**Backend** Node.js, Express, REST APIs, Server Actions, webhooks, authentication
-**Databases** PostgreSQL, MongoDB, Prisma, Supabase, Neon
-**CMS & Commerce** Sanity, Payload CMS, Medusa, Stripe, Razorpay
-**AI Development** AI coding agents, MCP, custom agents
-**Tools & Cloud** Git, GitHub, Docker, AWS, Vercel, Figma
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, Zustand, TanStack Query
+- **Animation & 3D:** GSAP, Motion, Three.js, React Three Fiber
+- **Backend:** Node.js, Express, REST APIs, Server Actions, webhooks, authentication
+- **Databases:** PostgreSQL, MongoDB, Prisma, Supabase, Neon
+- **CMS & Commerce:** Sanity, Payload CMS, Medusa, Stripe, Razorpay
+- **AI Development:** AI coding agents, MCP, custom agents
+- **Tools & Cloud:** Git, GitHub, Docker, AWS, Vercel, Figma
 
 ## Connect
 
