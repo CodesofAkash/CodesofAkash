@@ -1,61 +1,46 @@
 # Akash Sharma
 
-### Full Stack Developer
+### Full-Stack Developer
 
-I build production web applications with React, Next.js, and TypeScript — full-stack systems that
-pair a real backend and database with CMS-driven content and, where the product calls for it,
-real-time functionality.
+I build complete web products: marketing sites, e-commerce stores, dashboards, progressive web apps
+and AI-powered tools. I work across the stack, from interface to database and deployment, focused on
+smooth user experience and clean code. AI is part of how I build, from my own developer tooling to
+agents inside products.
 
-## What I Build
+Full-Stack Developer at WeframeTech since March 2026. Most of my project repos are private; the live
+links below show the work.
 
-Full-stack web applications end to end: the data model and API layer, not just the UI on top of
-it. That includes CMS-driven platforms where an editor controls content without a redeploy,
-commerce experiences with real checkout and order flows, and real-time systems — I've built a
-WebRTC-based live-streaming platform with an in-browser scene compositor, which sits well outside
-typical CRUD-app territory.
+## Projects
+
+### [Vidya Saathi](https://vidya-saathi.codesofakash.in) — study companion for students and mentors
+Students set small daily minimums, run a focus timer, plan exams and tasks on one calendar and revise
+topics on a spaced schedule; mentors see the real work, plan with them and review the week.
+Installable, works offline, with web push reminders.
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Web Push` `PWA`
+
+### [OpenStream](https://open-stream.codesofakash.in) — live streaming platform
+Go live from OBS or straight from the browser through a custom studio with camera, screen sharing and
+multiple sources, with real-time chat, follows and moderation.
+`Next.js` `TypeScript` `LiveKit` `Prisma` `PostgreSQL` `Clerk`
+
+### [Velvet Pour](https://mojito-cocktail.codesofakash.in) — brand website
+A scroll-animated brand site run from Sanity and localized for three countries.
+`Next.js` `Sanity` `GSAP` `Tailwind CSS`
+
+More, including my developer tools and earlier projects: [codesofakash.in/projects](https://codesofakash.in/projects)
 
 ## Tech Stack
 
-**Frontend**
-React, Next.js, TypeScript, Tailwind CSS, Zustand
-
-**Backend**
-Node.js, Express, Next.js Server Actions
-
-**CMS & Commerce**
-Sanity, Stripe
-
-**Databases**
-PostgreSQL, Prisma
-
-**Interactive / 3D**
-Three.js, React Three Fiber, GSAP
-
-**Tools**
-LiveKit (real-time video/WebRTC), Git
-
-## Featured Projects
-
-### [OpenStream](https://github.com/CodesofAkash/open-stream)
-A live streaming platform with dual publishing paths — OBS via LiveKit ingress, or straight from
-the browser with an in-browser scene compositor for mixing camera, screen, and overlays into one
-output. Real-time chat, follow/block, Sanity-backed content, Clerk auth, Prisma/PostgreSQL.
-**Live:** [open-stream.codesofakash.in](https://open-stream.codesofakash.in)
-
-### [Velvet Pour](https://github.com/CodesofAkash/mojito-cocktail)
-A CMS-driven marketing site where even the supported locales are Sanity content, not hardcoded —
-adding a market is an editorial change, not a redeploy. GSAP scroll storytelling, a real-time 3D
-visualization, and a CI-enforced performance budget.
-**Live:** [mojito-cocktail.vercel.app](https://mojito-cocktail.vercel.app)
-
-### [Apple 3D E-Commerce](https://github.com/CodesofAkash/apple-phone)
-An interactive 3D product site with a full commerce loop — multi-variant products, cart, Stripe
-Payment Intents checkout, order history, and a custom JWT auth system with email-based password
-reset. Backend currently offline (infrastructure, not implementation — see the repo for detail).
+**Frontend** Next.js, React, TypeScript, Tailwind CSS, Zustand, TanStack Query
+**Animation & 3D** GSAP, Motion, Three.js, React Three Fiber
+**Backend** Node.js, Express, REST APIs, Server Actions, webhooks, authentication
+**Databases** PostgreSQL, MongoDB, Prisma, Supabase, Neon
+**CMS & Commerce** Sanity, Payload CMS, Medusa, Stripe, Razorpay
+**AI Development** AI coding agents, MCP, custom agents
+**Tools & Cloud** Git, GitHub, Docker, AWS, Vercel, Figma
 
 ## Connect
 
-- Portfolio — [codesofakash.vercel.app](https://codesofakash.vercel.app)
+- Portfolio — [codesofakash.in](https://codesofakash.in)
 - LinkedIn — [linkedin.com/in/codesofakash](https://www.linkedin.com/in/codesofakash/)
 - X — [x.com/CodesOfAkash](https://x.com/CodesOfAkash)
-- GitHub — [github.com/CodesofAkash](https://github.com/CodesofAkash)
